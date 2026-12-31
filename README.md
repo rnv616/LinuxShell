@@ -10,8 +10,8 @@ This is a beginner-level shell coded in C for educational purposes. It uses conc
 6. The shell operates on a standard Read-Parse-Execute loop.
 
 ## Built-In Commands
-```cd ``` - changes the current working directory to the specified path
-``` help``` - displays a welcome message and lists all available built-in commands
+```cd ``` - changes the current working directory to the specified path\
+``` help``` - displays a welcome message and lists all available built-in commands\
 ```Exit``` - terminates the shell session
 
 ## Limitations
