@@ -11,7 +11,7 @@ This is a beginner-level shell coded in C for educational purposes. It uses conc
 
 ## Built-In Commands
 ```cd ``` - changes the current working directory to the specified path\
-``` help``` - displays a welcome message and lists all available built-in commands\
+```help``` - displays a welcome message and lists all available built-in commands\
 ```Exit``` - terminates the shell session
 
 ## Limitations
